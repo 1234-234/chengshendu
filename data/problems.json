@@ -1,0 +1,16 @@
+{
+  "problems": [
+    { "id": "p01", "text": "我害怕失败", "category": "自我", "keywords": ["失败", "害怕", "压力"] },
+    { "id": "p02", "text": "我想找到方向", "category": "自我", "keywords": ["方向", "迷茫", "未来"] },
+    { "id": "p03", "text": "我后悔过去的选择", "category": "时间", "keywords": ["后悔", "过去", "选择"] },
+    { "id": "p04", "text": "我觉得时间不够了", "category": "时间", "keywords": ["时间", "焦虑", "紧迫"] },
+    { "id": "p05", "text": "我不属于这里", "category": "归属", "keywords": ["归属", "孤独", "异乡"] },
+    { "id": "p06", "text": "我想改变现状", "category": "行动", "keywords": ["改变", "现状", "突破"] },
+    { "id": "p07", "text": "规则限制了我", "category": "行动", "keywords": ["规则", "限制", "束缚"] },
+    { "id": "p08", "text": "我在坚持什么", "category": "意义", "keywords": ["坚持", "意义", "价值"] },
+    { "id": "p09", "text": "我想被看见", "category": "关系", "keywords": ["看见", "认可", "存在"] },
+    { "id": "p10", "text": "我害怕孤独", "category": "关系", "keywords": ["孤独", "连接", "陪伴"] },
+    { "id": "p11", "text": "我不知道如何告别", "category": "时间", "keywords": ["告别", "结束", "放下"] },
+    { "id": "p12", "text": "我想重新开始", "category": "行动", "keywords": ["重新开始", "新生", "勇气"] }
+  ]
+}
